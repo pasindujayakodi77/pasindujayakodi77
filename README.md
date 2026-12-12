@@ -1,89 +1,105 @@
-<!-- Profile Header -->
 <div align="center">
-  <h1>Hi 👋, I'm Pasindu Jayakodi</h1>
-  <p><strong>IT Undergraduate </strong></p>
 
-  <a href="https://www.linkedin.com/in/pasindu-jayakodi-55164831a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" height="28"/>
-  </a>
-  <a href="mailto:pasindujayakodi77@gmail.com">
-    <img src="https://img.shields.io/badge/Email-181717?logo=gmail&logoColor=white" height="28"/>
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pasindu%20Jayakodi&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Mobile%20%26%20Full-Stack%20Developer%20%C2%B7%20Sri%20Lanka&descAlignY=57&descSize=18" width="100%" alt="Pasindu Jayakodi, Mobile and Full-Stack Developer, Sri Lanka"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+turn+real+problems+into+working+apps;Flutter+%2B+Firebase+on+mobile;MERN+stack+on+the+web;Open+to+internships+%E2%80%94+let's+talk!" alt="I turn real problems into working apps. Open to internships."/>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-pasindu-jayakodi.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pasindu-jayakodi-55164831a/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pasindujayakodi77@gmail.com?subject=Hi%20Pasindu%2C%20I%20saw%20your%20GitHub)
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 Hey, glad you're here
 
-I’m a ** Information Technology undergraduate** passionate about building **real-world software products**.  
-I enjoy working across **mobile, full-stack web, and practical AI**, focusing on clean code, usability, and scalability.
+I'm an **IT undergraduate** who likes building software people can actually use: a traveller finding their way, or a shop keeping track of its stock.
 
-- 🎓 University of Moratuwa, Sri Lanka  
-- 💡 Interests: **Mobile Apps, Full-Stack Development, AI & Data Analytics**  
-- 🛠 Comfortable with **Flutter**, **MERN stack**, and modern dev tools  
-- 📫 Reach me: **pasindujayakodi77@gmail.com**
+- 🎓 **BIT (External Degree)**, University of Moratuwa
+- 🗣️ **Diploma in English** (in progress), University of Rajarata
+- 📱 I build with **Flutter** and the **MERN stack**
+- 🤖 Interested in **practical AI** and **data analytics**
+- 💼 **Open to internships** in software, mobile and full-stack roles
 
 ---
 
 ## 🚀 Featured Projects
 
-> Projects recruiters care about (not clones)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 📱 **Mobile-Based Tourist Assistance System**  
-  *Flutter · Firebase · Location-Aware Services*  
-  → Smart travel guidance, real-time info, and user-friendly mobile UX
+### 📱 Tourist Assistance System
+**Helping travellers on the move**
 
-- 🌐 **Inventory / POS Web System**  
-  *MERN Stack*  
-  → Product management, stock tracking, and business-oriented workflows
+A mobile app for smart travel guidance, real-time information and location-aware help.
+
+`Flutter` `Dart` `Firebase`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 Inventory / POS System
+**Helping businesses stay organised**
+
+A web system for product management, stock tracking and day-to-day business workflows.
+
+`MongoDB` `Express` `React` `Node.js`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**[Explore all my repositories →](https://github.com/pasindujayakodi77?tab=repositories)**
+
+</div>
+
+---
 
 ## 🧰 Tech Stack
 
-### Languages & Frameworks
-<p>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg"/>
-</p>
-
-### Tools & Platforms
-<p>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg"/>
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
-</p>
-
----
-
-## 📈 Contribution Graph
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pasindujayakodi77&theme=react-dark&hide_border=true" alt="Activity Graph"/>
+
+**Build**
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,js,react,nodejs,express" alt="Flutter, Dart, JavaScript, React, Node.js, Express"/>
+
+**Data and tools**
+
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,git,github,androidstudio,vscode" alt="MongoDB, Firebase, Git, GitHub, Android Studio, VS Code"/>
+
 </div>
 
 ---
 
-## 🎯 What I’m Looking For
+## 📈 My Activity
 
-- 💼 **Software Engineering / Mobile / Full-Stack Internships**
-- 🤝 Opportunities to learn, contribute, and grow in real production environments
-- 🌱 Teams that value clean code, collaboration, and continuous learning
-
----
 <div align="center">
-  
-[![GitHub Stats](https://img.shields.io/badge/Profile-pasindujayakodi77-181717?style=for-the-badge&logo=github)](https://github.com/pasindujayakodi77)
-[![Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/pasindujayakodi77&query=$.public_repos&label=Repositories&style=for-the-badge&logo=github&color=blue)](https://github.com/pasindujayakodi77?tab=repositories)
-
-**💡 My best work is in my pinned repositories!**
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pasindujayakodi77&theme=react-dark&hide_border=true&area=true" width="100%" alt="Pasindu's GitHub contribution graph"/>
 </div>
 
+---
+
+## 💬 Let's Talk
+
+| If you are... | Let's talk about... |
+|---|---|
+| 🧑‍💼 **A recruiter** | An internship where I can contribute and grow |
+| 👨‍💻 **A developer** | Flutter, MERN, or a project we could build together |
+| 💡 **Someone with an idea** | The problem you want solved |
+| 🎓 **A fellow student** | What we're learning and building |
+
 <div align="center">
-  <sub>© Pasindu Jayakodi · Built with ❤️ and curiosity</sub>
+
+### Seen something you like? One message is all it takes.
+
+[![Start a conversation](https://img.shields.io/badge/📩_Start_a_conversation-2ea44f?style=for-the-badge)](mailto:pasindujayakodi77@gmail.com?subject=Let's%20talk&body=Hi%20Pasindu%2C%0A%0AI%20saw%20your%20GitHub%20and%20wanted%20to%20talk%20about...)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt=""/>
+
 </div>
