@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pasindu%20Jayakodi&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Mobile%20%26%20Full-Stack%20Developer%20%C2%B7%20Sri%20Lanka&descAlignY=57&descSize=18" width="100%" alt="Pasindu Jayakodi, Mobile and Full-Stack Developer, Sri Lanka"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pasindu%20Jayakodi&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=MERN%20Full-Stack%20Developer%20%C2%B7%20Sri%20Lanka&descAlignY=57&descSize=18" width="100%" alt="Pasindu Jayakodi,Code · Ship · Grow, Sri Lanka"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+turn+real+problems+into+working+apps;Flutter+%2B+Firebase+on+mobile;MERN+stack+on+the+web;Open+to+internships+%E2%80%94+let's+talk!" alt="I turn real problems into working apps. Open to internships."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+turn+real+problems+into+working+apps;MERN+%2B+TypeScript+on+the+web;2+full-stack+projects+with+live+demos;Open+to+junior+roles+%E2%80%94+let's+talk!" alt="I turn real problems into working apps. Open to junior roles."/>
 
 <br/>
 
@@ -16,13 +16,12 @@
 
 ## 👋 Hey, glad you're here
 
-I'm an **IT undergraduate** who likes building software people can actually use: a traveller finding their way, or a shop keeping track of its stock.
+I'm a **final-year IT undergraduate** who builds full-stack web apps people can actually use. I also work face to face with customers in financial services, so I know how to explain things simply and handle data carefully.
 
-- 🎓 **BIT (External Degree)**, University of Moratuwa
+- 🎓 **Bachelor of Information Technology**, University of Moratuwa (2022 – 2026)
+- 💻 **Freelance MERN Developer** on Fiverr
 - 🗣️ **Diploma in English** (in progress), University of Rajarata
-- 📱 I build with **Flutter** and the **MERN stack**
-- 🤖 Interested in **practical AI** and **data analytics**
-- 💼 **Open to internships** in software, mobile and full-stack roles
+- 💼 **Open to** Junior Software Developer, Application Support and IT Support roles
 
 ---
 
@@ -32,32 +31,42 @@ I'm an **IT undergraduate** who likes building software people can actually use:
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Tourist Assistance System
-**Helping travellers on the move**
+### 🛒 ShopFlow
+**Inventory and sales management**
 
-A mobile app for smart travel guidance, real-time information and location-aware help.
+<a href="https://frontend-shop-web-app.vercel.app/"><img src="https://raw.githubusercontent.com/pasindujayakodi77/portfolio-pasindu-jayakodi/main/shopflow.png" width="100%" alt="ShopFlow landing page"/></a>
 
-`Flutter` `Dart` `Firebase`
+- Tracks inventory, sales and expenses
+- JWT login, each business sees only its own data
+- Sales analytics and low-stock alerts
+- PDF and Excel report exports
+
+`React` `Node.js` `Express` `MongoDB` `Tailwind` `Chart.js`
+
+**[▶ Live demo](https://frontend-shop-web-app.vercel.app/)** · **[Code](https://github.com/pasindujayakodi77/frontend-shop-web-app)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 Inventory / POS System
-**Helping businesses stay organised**
+### 📚 Student Planner
+**Student productivity management**
 
-A web system for product management, stock tracking and day-to-day business workflows.
+<a href="https://studentplanner-beta.vercel.app/"><img src="https://raw.githubusercontent.com/pasindujayakodi77/portfolio-pasindu-jayakodi/main/studentplanner.png" width="100%" alt="Student Planner dashboard"/></a>
 
-`MongoDB` `Express` `React` `Node.js`
+- Tasks, deadlines and study sessions
+- Pomodoro timer and progress tracking
+- JWT refresh tokens and Google sign-in
+- Analytics dashboards and admin panel
+
+`React` `TypeScript` `Node.js` `Express` `MongoDB` `Tailwind`
+
+**[▶ Live demo](https://studentplanner-beta.vercel.app/)** · **[Code](https://github.com/pasindujayakodi77/olevelstudentplanner)**
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-**[Explore all my repositories →](https://github.com/pasindujayakodi77?tab=repositories)**
-
-</div>
+📱 **Also:** Mobile-Based Tourist Assistance System (`Flutter` `Firebase`)
 
 ---
 
@@ -67,13 +76,22 @@ A web system for product management, stock tracking and day-to-day business work
 
 **Build**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,js,react,nodejs,express" alt="Flutter, Dart, JavaScript, React, Node.js, Express"/>
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,tailwind,flutter,dart" alt="React, TypeScript, JavaScript, Node.js, Express, Tailwind CSS, Flutter, Dart"/>
 
 **Data and tools**
 
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,git,github,androidstudio,vscode" alt="MongoDB, Firebase, Git, GitHub, Android Studio, VS Code"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase,git,github,githubactions,vercel,vscode" alt="MongoDB, MySQL, SQLite, Firebase, Git, GitHub, GitHub Actions, Vercel, VS Code"/>
 
 </div>
+
+---
+
+## 📜 Courses
+
+- MERN Full Stack Development, Skyrek Academy (2025 – 2026)
+- MERN Essential Training, LinkedIn Learning (2026)
+- Practical GitHub Actions, LinkedIn Learning (2025)
+- Databases with Python: MySQL, SQLite & MongoDB, Udemy (2024)
 
 ---
 
@@ -89,8 +107,8 @@ A web system for product management, stock tracking and day-to-day business work
 
 | If you are... | Let's talk about... |
 |---|---|
-| 🧑‍💼 **A recruiter** | An internship where I can contribute and grow |
-| 👨‍💻 **A developer** | Flutter, MERN, or a project we could build together |
+| 🧑‍💼 **A recruiter** | A junior developer or support role where I can contribute and grow |
+| 👨‍💻 **A developer** | MERN, Flutter, or a project we could build together |
 | 💡 **Someone with an idea** | The problem you want solved |
 | 🎓 **A fellow student** | What we're learning and building |
 
