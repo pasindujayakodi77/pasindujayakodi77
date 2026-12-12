@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pasindu%20Jayakodi&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=MERN%20Full-Stack%20Developer%20%C2%B7%20Sri%20Lanka&descAlignY=57&descSize=18" width="100%" alt="Pasindu Jayakodi,Code · Ship · Grow, Sri Lanka"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pasindu%20Jayakodi&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Code%20%C2%B7%20Ship%20%C2%B7%20Grow&descAlignY=57&descSize=18" width="100%" alt="Pasindu Jayakodi, Code · Ship · Grow"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+turn+real+problems+into+working+apps;MERN+%2B+TypeScript+on+the+web;2+full-stack+projects+with+live+demos;Open+to+junior+roles+%E2%80%94+let's+talk!" alt="I turn real problems into working apps. Open to junior roles."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+turn+real+problems+into+working+apps;MERN+%2B+TypeScript+on+the+web;2+full-stack+projects+with+live+demos;Seeking+a+software+internship+%E2%80%94+let's+talk!" alt="I turn real problems into working apps. Seeking a software internship."/>
 
 <br/>
 
